@@ -78,7 +78,7 @@ Free Aura instances pause after 3 days without use and are deleted after 30 days
 ## Known limits
 
 - Roles come from each artist's instruments on Wikidata, not their role in a specific band (for example, Greg Lake is listed as Acoustic Guitar / Harmonica in King Crimson).
-- Artists and bands are matched by name, so different people or bands with the same name share one node (two musicians named Mick Jones; two bands named Nirvana). The [audit agent](https://github.com/giselle-ajanel/media_metadata_audit_agent) flags these for a person to review.
+- Artists and bands are matched by name, so different people or bands with the same name share one node (two musicians named Mick Jones; two bands named Nirvana). The [audit agent](https://github.com/giselle-ajanel/media_metadata_audit_agent) sends the Mick Jones case to a person; the two Nirvanas need an outside reference such as Wikidata IDs to tell apart.
 - Some rosters include later or reunion members, 53 bands have genre "Unknown", and 75 have no formed year.
 - The graph covers 1,028 artists, so many real connections are missing.
 
