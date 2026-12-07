@@ -47,14 +47,13 @@ The agent has four tools:
 
 - 1,028 artists, 210 bands, 1,142 memberships
 - 102 artists belong to two or more bands, which gives the agent supergroups and side projects to find
-- Source: [Wikidata](https://www.wikidata.org/) band memberships (CC0), built by `expand_music_connections.py` on top of the original 35 hand-entered rows in `music_connections.csv`
+- Source: [Wikidata](https://www.wikidata.org/) band memberships (CC0), built by `expand_music_connections.py` starting from 35 hand-entered rows
 
 ## Files
 
 | File | Purpose |
 |------|---------|
 | `music_connections_expanded.csv` | Full dataset used by the agent |
-| `music_connections.csv` | Original 35-row dataset |
 | `expand_music_connections.py` | Pulls band memberships from Wikidata to build the expanded dataset |
 | `neo4j_importer_cypher_script_2026-07-29.cypher` | Creates constraints and loads artists, bands, and memberships |
 | `Music Discovery Assistant.json` | Agent configuration exported from Aura |
