@@ -4,6 +4,10 @@ A GraphRAG agent that answers plain-language questions about musicians and bands
 
 Built with Neo4j Aura Agent, Cypher template tools, and Text2Cypher.
 
+## Companion project: Media Metadata Audit Agent
+
+The same dataset powers a second agent that keeps this data accurate: [media_metadata_audit_agent](https://github.com/giselle-ajanel/media_metadata_audit_agent). Rule-based checks flag duplicates, conflicts, missing values, and policy violations, a LangGraph and Gemini agent investigates each one and proposes a fix, and a person approves every change in an audit log. It runs nightly on AWS (Lambda, DynamoDB, API Gateway, Terraform), and it sends name collisions like the two Mick Joneses below to a person instead of guessing.
+
 ## Demo
 
 `music-discovery.mov` shows the agent answering questions in real time.
@@ -74,7 +78,7 @@ Free Aura instances pause after 3 days without use and are deleted after 30 days
 ## Known limits
 
 - Roles come from each artist's instruments on Wikidata, not their role in a specific band (for example, Greg Lake is listed as Acoustic Guitar / Harmonica in King Crimson).
-- Artists and bands are matched by name, so different people or bands with the same name share one node (two musicians named Mick Jones; two bands named Nirvana).
+- Artists and bands are matched by name, so different people or bands with the same name share one node (two musicians named Mick Jones; two bands named Nirvana). The [audit agent](https://github.com/giselle-ajanel/media_metadata_audit_agent) flags these for a person to review.
 - Some rosters include later or reunion members, 53 bands have genre "Unknown", and 75 have no formed year.
 - The graph covers 1,028 artists, so many real connections are missing.
 
