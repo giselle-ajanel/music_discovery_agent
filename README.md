@@ -1,5 +1,7 @@
 # Music Discovery Assistant
 
+![Music_Discovery_Agent thumbnail](assets/thumbnail.jpg)
+
 A GraphRAG agent that answers plain-language questions about musicians and bands by querying a Neo4j knowledge graph. Ask how two artists are connected, who was in a band, or which side projects a band's members played in, and the agent answers only from what the graph returns.
 
 Built with Neo4j Aura Agent, Cypher template tools, and Text2Cypher.
